@@ -7,8 +7,8 @@
 | Documento | Direzione artistica |
 | Identificativo | YON-ART-001 |
 | Versione | 2.0 |
-| Stato | **BOZZA DI REVISIONE — da valutare e approvare** |
-| Data di revisione | 2026-12-21 |
+| Stato | **APPROVATA** |
+| Approvazione | 2026-12-21 |
 | Versione precedente | 1.0, approvata il 2026-12-18 |
 | Ambito | Identità visiva comune delle illustrazioni del racconto |
 | Destinazione | Tavole editoriali e video narrativo |
@@ -247,15 +247,15 @@ Le immagini devono funzionare sia come illustrazioni autonome sia all'interno di
 
 ## 11. Stato e ambito della revisione
 
-Questa versione 2.0 costituisce una **proposta di revisione complessiva** della direzione artistica precedentemente approvata.
+Questa versione 2.0 costituisce la **direzione artistica approvata** per il progetto e sostituisce, per le attività future, la versione 1.0.
 
-La versione 1.0 resta documentata nella cronologia e non viene considerata cancellata. Fino all'approvazione esplicita della versione 2.0, lo stato della direzione artistica aggiornata è **in valutazione**.
+La versione 1.0 resta documentata nella cronologia come precedente approvato. La versione 2.0 è il riferimento operativo vigente.
 
-L'eventuale approvazione di questo documento definirà l'identità visiva generale, ma non equivarrà all'approvazione della pianificazione delle tavole, dei singoli prompt o delle immagini. Tali fasi restano separate e richiedono i rispettivi passaggi di esame e validazione.
+L'approvazione di questo documento definisce l'identità visiva generale, ma non equivale all'approvazione della pianificazione delle tavole, dei singoli prompt o delle immagini. Tali fasi restano separate e richiedono i rispettivi passaggi di esame e validazione.
 
 ## 12. Cronologia delle revisioni
 
 | Versione | Data | Modifica | Stato |
 |---|---|---|---|
 | 1.0 | 2026-12-18 | Prima formalizzazione della direzione artistica; prevalenza grafica e incisoria, palette ristretta e desaturata, riferimenti Martin, Redon, Doré, Beksiński e Giger. | Approvata |
-| 2.0 | 2026-12-21 | Revisione complessiva proposta: naturalismo visionario e oscuro, tecnica mista pittorica e disegnata, palette variabile per snodo, integrazione di principi di naturalismo fantastico ed ecologia immaginaria. | Bozza da valutare |
+| 2.0 | 2026-12-21 | Revisione complessiva: naturalismo visionario e oscuro, tecnica mista pittorica e disegnata, palette variabile per snodo, integrazione di principi di naturalismo fantastico ed ecologia immaginaria. | Approvata |
