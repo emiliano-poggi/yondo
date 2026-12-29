@@ -24,3 +24,6 @@ Project approval and illustration approval are separate. Do not add private sour
 
 ## GitHub Pages
 The workflow in `.github/workflows/deploy-pages.yml` builds on pushes to `main` affecting website code or project metadata, then deploys the artifact. In repository Settings → Pages, select **GitHub Actions** as the build and deployment source. Pages must be available for the repository's visibility and plan.
+
+## Deployment activation
+The workflow attempts to enable the Pages site automatically when GitHub permissions and the repository plan allow it. If that operation is denied, enable Pages in repository Settings → Pages or use a public repository / eligible paid plan.
