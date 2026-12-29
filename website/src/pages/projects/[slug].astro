@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import projects from "../../data/projects.json";
+export function getStaticPaths() {
+  return projects.filter((project) => project.publicationStatus === "approved").map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+const { project } = Astro.props;
+const illustrations = (project.illustrations ?? []).filter((item) => item.status === "approved");
+---
+<BaseLayout title={project.title} description={project.description}>
+  <article class="project">
+    <a class="back" href="/yondo/">← TUTTI I PROGETTI</a>
+    <header class="hero">
+      <p class="eyebrow">PROGETTO EDITORIALE · {project.author.toUpperCase()}</p>
+      <h1>{project.title}</h1>
+      <p class="description">{project.description}</p>
+      <dl>
+        <div><dt>Autore</dt><dd>{project.author}</dd></div>
+        <div><dt>Lingua</dt><dd>{project.language.toUpperCase()}</dd></div>
+        {project.artDirectionVersion && <div><dt>Direzione artistica</dt><dd>v{project.artDirectionVersion}</dd></div>}
+      </dl>
+    </header>
+    {project.publicDescription && <section class="editorial"><h2>Il progetto</h2><p>{project.publicDescription}</p></section>}
+    <section class="gallery">
+      <div class="gallery-head"><h2>Tavole</h2><span>{illustrations.length.toString().padStart(2,"0")} IMMAGINI</span></div>
+      {illustrations.length ? <div class="plates">{illustrations.map((item) => <figure><img src={item.image} alt={item.alt ?? item.title ?? project.title} loading="lazy"/>{(item.title || item.caption) && <figcaption>{item.title}{item.caption && <span>{item.caption}</span>}</figcaption>}</figure>)}</div> : <p class="empty">Le tavole approvate per la pubblicazione saranno presentate in questa sezione.</p>}
+    </section>
+  </article>
+</BaseLayout>
+<style>
+.project{max-width:1200px;margin:auto;padding:55px clamp(22px,7vw,100px) 120px}
+.back,.eyebrow,.gallery-head span,dt{font:10px 'DM Mono',monospace;letter-spacing:.12em;color:#b49a74}
+.hero{padding:100px 0 90px;border-bottom:1px solid #ffffff25}
+h1{font:500 clamp(48px,8vw,92px)/1.02 'Playfair Display',serif;letter-spacing:-.04em;margin:26px 0}
+.description{font-size:18px;color:#b9b1a4;max-width:620px;line-height:1.7}
+dl{display:flex;flex-wrap:wrap;gap:45px;margin-top:55px}
+dt{margin-bottom:10px}dd{margin:0;font-size:14px}
+.editorial{padding:65px 0;border-bottom:1px solid #ffffff25;max-width:760px}
+h2{font:500 30px 'Playfair Display',serif}
+.editorial p,.empty{color:#b9b1a4;line-height:1.8}
+.gallery{padding-top:65px}
+.gallery-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff30;padding-bottom:15px}
+.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;padding-top:30px}
+figure{margin:0}figure img{width:100%;height:auto;display:block;background:#24231f}
+figcaption{padding-top:12px;font:13px 'Playfair Display',serif;color:#e5ddcf}
+figcaption span{display:block;font:12px 'DM Sans',sans-serif;color:#a69f93;margin-top:5px}
+.empty{padding:36px 0}
+</style>
