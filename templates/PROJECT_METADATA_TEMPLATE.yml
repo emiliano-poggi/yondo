@@ -1,0 +1,13 @@
+# Public-facing metadata. Only publication_status: approved is eligible for the site.
+slug: example-project
+title: Example literary work
+author: Author name
+language: en
+description: Short original editorial description written for publication.
+publication_status: draft # draft | approved
+project_status: in_progress
+year: null
+cover: null # Path under website/public, only for an approved asset
+art_direction_version: null
+links: []
+illustrations: []
