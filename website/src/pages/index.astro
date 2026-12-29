@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import projects from "../data/projects.json";
 const approved = projects.filter((project) => project.publicationStatus === "approved");
+const assetUrl = (asset) => `${import.meta.env.BASE_URL}${asset.replace(/^\/+/, "")}`;
 ---
 <BaseLayout title="Progetti" description="Catalogo di progetti editoriali di trasposizione illustrata.">
   <section class="intro">
@@ -16,7 +17,7 @@ const approved = projects.filter((project) => project.publicationStatus === "app
         {approved.map((project) => (
           <a class="project-card" href={`/yondo/projects/${project.slug}/`}>
             <div class="cover">
-              {project.cover ? <img src={project.cover} alt="" loading="lazy"/> : <div class="cover-mark">ILLUSTRATED<br/>LITERARY PROJECT</div>}
+              {project.cover ? <img src={assetUrl(project.cover)} alt="" loading="lazy"/> : <div class="cover-mark">ILLUSTRATED<br/>LITERARY PROJECT</div>}
               <span class="index">{project.slug.toUpperCase()}</span>
             </div>
             <div class="card-meta"><span>{project.author}</span><span>{project.language.toUpperCase()}</span></div>
