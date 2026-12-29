@@ -11,7 +11,7 @@
 La documentazione storica resta nei percorsi originari `docs/` e `prompts/` per preservare riferimenti e cronologia. Non viene copiata né riscritta in questa fase.
 
 ## Fonte
-L'EPUB di lavoro è gestito separatamente nella Library del progetto. Non inserirlo nel repository pubblico o nel sito. Verificare edizione e diritti prima di pubblicare estratti.
+L'EPUB di lavoro è archiviato nella Library: `/Progetti letterari/Gli Orrori di Yondo/Fonti/Clark Ashton Smith - Gli Orrori di Yondo (1979).epub`. Non inserirlo nel repository pubblico o nel sito. Verificare edizione e diritti prima di pubblicare estratti.
 
 ## Stato editoriale
 La mappa narrativa globale è approvata. La direzione artistica v2.0 è approvata. Analisi, pianificazione e immagini mantengono gli stati registrati nei rispettivi documenti. La presenza di un prompt nel repository non equivale all'approvazione della tavola.
