@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import projects from "../data/projects.json";
 const approved = projects.filter((project) => project.publicationStatus === "approved");
-const assetUrl = (asset) => `${import.meta.env.BASE_URL}${asset.replace(/^\/+/, "")}`;
+const assetUrl = (asset: string) => `${import.meta.env.BASE_URL}${asset.replace(/^\/+/, "")}`;
 ---
 <BaseLayout title="Progetti" description="Catalogo di progetti editoriali di trasposizione illustrata.">
   <section class="intro">
