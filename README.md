@@ -38,7 +38,7 @@ website/        Astro catalogue and project pages
 - [Art direction](docs/ART_DIRECTION.md) — approved v2.0 (2026-12-21).
 - [Prompt archive](prompts/README.md).
 
-The original EPUB is managed separately in the project's Library. It is not stored in this repository and must not be copied to the public site.
+The original EPUB is managed separately in the project's Library at `/Progetti letterari/Gli Orrori di Yondo/Fonti/Clark Ashton Smith - Gli Orrori di Yondo (1979).epub`. It is not stored in this repository and must not be copied to the public site.
 
 ## Public website
 The site is a **hybrid catalogue**: one central catalogue and a dedicated page for each approved project, with a gallery of individually approved illustrations.
