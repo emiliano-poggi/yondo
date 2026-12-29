@@ -6,6 +6,7 @@ export function getStaticPaths() {
 }
 const { project } = Astro.props;
 const illustrations = (project.illustrations ?? []).filter((item) => item.status === "approved");
+const assetUrl = (asset) => `${import.meta.env.BASE_URL}${asset.replace(/^\/+/, "")}`;
 ---
 <BaseLayout title={project.title} description={project.description}>
   <article class="project">
@@ -23,7 +24,7 @@ const illustrations = (project.illustrations ?? []).filter((item) => item.status
     {project.publicDescription && <section class="editorial"><h2>Il progetto</h2><p>{project.publicDescription}</p></section>}
     <section class="gallery">
       <div class="gallery-head"><h2>Tavole</h2><span>{illustrations.length.toString().padStart(2,"0")} IMMAGINI</span></div>
-      {illustrations.length ? <div class="plates">{illustrations.map((item) => <figure><img src={item.image} alt={item.alt ?? item.title ?? project.title} loading="lazy"/>{(item.title || item.caption) && <figcaption>{item.title}{item.caption && <span>{item.caption}</span>}</figcaption>}</figure>)}</div> : <p class="empty">Le tavole approvate per la pubblicazione saranno presentate in questa sezione.</p>}
+      {illustrations.length ? <div class="plates">{illustrations.map((item) => <figure><img src={assetUrl(item.image)} alt={item.alt ?? item.title ?? project.title} loading="lazy"/>{(item.title || item.caption) && <figcaption>{item.title}{item.caption && <span>{item.caption}</span>}</figcaption>}</figure>)}</div> : <p class="empty">Le tavole approvate per la pubblicazione saranno presentate in questa sezione.</p>}
     </section>
   </article>
 </BaseLayout>
