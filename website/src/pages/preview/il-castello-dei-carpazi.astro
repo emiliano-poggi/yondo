@@ -1,0 +1,72 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+
+const base = import.meta.env.BASE_URL;
+const plates = [
+  {
+    id: "ILL-001",
+    title: "Il presagio del faggio",
+    image: "ill-001.webp",
+    alt: "Un pastore osserva il castello lontano dalla valle.",
+    caption: "Frik osserva il castello di Orgall e il faggio sul bastione."
+  },
+  {
+    id: "ILL-002",
+    title: "Il fumo sul donjon",
+    image: "ill-002.webp",
+    alt: "Frik osserva il castello attraverso un cannocchiale accanto a un venditore ambulante.",
+    caption: "Frik individua un sottile filo di fumo levarsi dal mastio."
+  }
+];
+---
+<BaseLayout
+  title="Il castello dei Carpazi — Anteprima"
+  description="Anteprima di lavoro delle prime due tavole del progetto illustrato Il castello dei Carpazi di Jules Verne."
+>
+  <article class="preview">
+    <a class="back" href={base}>← CATALOGO</a>
+    <header class="hero">
+      <p class="eyebrow">JULES VERNE · PROGETTO EDITORIALE</p>
+      <p class="notice">ANTEPRIMA PUBBLICA · IMMAGINI PROVVISORIE</p>
+      <h1>Il castello<br /><em>dei Carpazi</em></h1>
+      <p class="lede">Prime due tavole del progetto di trasposizione illustrata del romanzo di Jules Verne.</p>
+      <p class="status">Materiali di prova: le immagini potranno essere sostituite dopo la successiva fase di generazione e revisione.</p>
+    </header>
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="section-head">
+        <h2 id="gallery-title">Tavole</h2>
+        <span>02 IMMAGINI · VERSIONE DI PROVA</span>
+      </div>
+      {plates.map((plate) => (
+        <figure>
+          <img src={`${base}projects/il-castello-dei-carpazi/${plate.image}`} alt={plate.alt} loading="lazy" />
+          <figcaption>
+            <div class="plate-meta">{plate.id}</div>
+            <h3>{plate.title}</h3>
+            <p>{plate.caption}</p>
+          </figcaption>
+        </figure>
+      ))}
+    </section>
+  </article>
+</BaseLayout>
+<style>
+.preview{max-width:1180px;margin:auto;padding:48px clamp(22px,7vw,100px) 120px}
+.back,.eyebrow,.notice,.section-head span,.plate-meta{font:10px 'DM Mono',monospace;letter-spacing:.12em;color:#b49a74}
+.hero{padding:80px 0 76px;border-bottom:1px solid #ffffff25}
+.notice{display:inline-block;margin:26px 0 0;padding:9px 12px;border:1px solid #a47742;color:#d4b98e}
+h1{font:500 clamp(52px,8vw,96px)/.98 'Playfair Display',serif;letter-spacing:-.045em;margin:28px 0}
+h1 em{color:#c2a77e;font-weight:500}
+.lede{font-size:18px;line-height:1.7;color:#c1b9ad;max-width:650px}
+.status{font-size:13px;line-height:1.6;color:#948d81;max-width:650px;margin-top:24px}
+.gallery{padding-top:62px}
+.section-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff30;padding-bottom:15px;gap:20px}
+h2{font:500 30px 'Playfair Display',serif;margin:0}
+figure{margin:38px 0 70px}
+figure img{display:block;width:100%;height:auto;background:#24231f}
+figcaption{padding-top:18px}
+.plate-meta{color:#b49a74}
+h3{font:500 28px 'Playfair Display',serif;margin:8px 0}
+figcaption p{font-size:14px;color:#aaa397;line-height:1.6;margin:0}
+@media(max-width:600px){.hero{padding:60px 0}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
