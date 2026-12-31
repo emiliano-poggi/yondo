@@ -69,6 +69,10 @@ La disposizione generale e le caratteristiche sopra elencate derivano dalla desc
 
 La reference sheet AR-001 v1.0 è stata generata e approvata nella conversazione il 31 dicembre 2026. Il file immagine originale generato è disponibile come allegato della conversazione; non è ancora incorporato nel repository GitHub. Il documento registra quindi l'approvazione e i vincoli, ma non dichiara completato il trasferimento dell'asset binario.
 
+## Prompt delle schede
+
+I prompt ricostruiti per i dodici personaggi, i due ambienti e il modello architettonico sono raccolti in [prompts/atlante-visivo-prompts-ricostruiti.md](../prompts/atlante-visivo-prompts-ricostruiti.md). Sono ricostruzioni editoriali, non trascrizioni degli originali; restano da revisionare e approvare. La loro registrazione non autorizza automaticamente la generazione di nuove immagini.
+
 ## Decisioni cromatiche approvate
 
 - Cremisi riservato esclusivamente a Stilla, alla sua memoria e ai riferimenti visivi a lei associati.
