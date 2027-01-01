@@ -1,6 +1,6 @@
 # I06 — Il pendolo e i ratti
 
-- **Versione:** 1.5
+- **Versione:** 1.6
 - **Stato:** prompt revisionato; nuova immagine generata, in attesa di revisione editoriale
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P018–P021
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
@@ -21,7 +21,7 @@ The cell must read unmistakably as square. Its walls are formed by large metal p
 
 The ceiling is very high, approximately thirty to forty feet above the floor. It is constructed in a manner similar to the metal-plated walls. Its height must be unmistakable: show a substantial vertical interval between the protagonist and the ceiling, with the upper enclosure occupying a large, readable part of the composition. Use strong architectural perspective and visible ceiling depth to communicate a lofty chamber, not a low room with a ceiling immediately above the subject.
 
-One ceiling panel bears a large, faded painted allegorical figure of Father Time, following the traditional iconography: an aged, bearded winged personification of Time, with the familiar attributes and solemn pose of the old allegory. The sole deliberate substitution is that the object in his hand is a pendulum instead of a scythe. The fresco must read immediately as a painted allegory of Time, not as a generic muscular man or a demon. The pendulum in the fresco is an attribute held by the figure; the real suspended pendulum hangs below the panel in the same visual alignment.
+One ceiling panel bears a large, faded painted allegorical figure of Father Time, closely following the user's supplied visual reference: an elderly, gaunt, long-bearded man with a severe hollow-eyed face, wearing a voluminous heavy hooded mantle with deep, weighty folds. He is shown frontally in a monumental seated or crouched pose, arms extended to either side. One hand holds the traditional scythe; the other holds a small balance-like pendulum weight suspended from a slender cord, following the reference image. The real pendulum mechanism hangs down from the ceiling in front of this painted panel, aligned with the figure and the protagonist below. The fresco must read immediately as the traditional allegory of Time, not as a generic muscular man or a demon. Preserve the aged mural's muted, damp-worn surface and painterly character.
 
 A real pendulum hangs directly above the centre of the protagonist's body, in exact vertical alignment with the central wooden framework. The painted figure of Time is on the ceiling panel immediately behind and above the pendulum, visually aligned with it. The blade, its suspension rod and the protagonist form one clear vertical axis. The pendulum must not appear displaced toward a wall or unrelated to the captive's position. It is unmistakably a real suspended object, not merely part of the painting.
 
@@ -57,7 +57,7 @@ Use selective, dramatic lighting to reveal the protagonist, the pendulum blade, 
 
 Use a restrained palette of mineral greys, graphite, cold browns, muted ochres, dirty ivory and blue-grey or green-grey shadows. The metal plates should appear aged and slightly oxidised; the brass rod should have a subdued metallic warmth; the crescent blade should catch a limited, cold reflection. The wall and ceiling paintings must look faded and affected by dampness.
 
-Render the wooden framework as plain, low and rough. Render the restraint as one continuous heavy leather surcingle passed in many tight convolutions. Each turn visibly wraps around the body and limbs and secures them against the wooden frame; the leather bands compress the clothing and body and show clear tension, pressure and overlap. They must read as bindings, not as a cover or blanket. No soft textile bandages, no loose strips. The floor is worn stone, the dish simple earthenware, and the rats have naturalistic anatomy and fur.
+Render the wooden framework as plain, low and rough. Render the restraint as one continuous heavy leather surcingle passed in many extremely tight convolutions. Each turn visibly wraps around the body and limbs and secures them against the wooden frame. Emphasise deep compressed folds in the clothing beside the leather, fabric bunched and pinched under the bands, and believable pressure indentations on exposed skin. The bands must visibly cinch and immobilise the body, not merely lie across it. They must read as bindings, not as a cover or blanket. No soft textile bandages, no loose strips. The floor is worn stone, the dish simple earthenware, and the rats have naturalistic anatomy and fur.
 
 ### Narrative and continuity constraints
 
