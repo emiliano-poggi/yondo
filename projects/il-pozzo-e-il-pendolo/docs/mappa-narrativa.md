@@ -1,7 +1,7 @@
 # Il pozzo e il pendolo — Mappatura narrativa
 
-**Versione:** 2  
-**Stato:** proposta revisionata, in attesa di approvazione  
+**Versione:** 3  
+**Stato:** approvata  
 **Fonte:** `il-pozzo-e-il-pendolo.txt` (testo inglese fornito nei Project sources)  
 **Unità testuali:** 38 paragrafi, identificati da P001 a P038  
 **Criterio:** i paragrafi sono mantenuti nell'ordine della fonte e assegnati una sola volta ai nuclei narrativi.
@@ -233,9 +233,16 @@ Per ciascun nucleo sono indicati gli elementi visivi descritti nel testo, il pot
 
 ## Stato del progetto
 
-- Mappatura narrativa: **proposta revisionata; salvataggio richiesto dall'utente**.
-- Valutazione preliminare del potenziale illustrativo: **proposta**.
-- Stima delle tavole: **indicativa, da verificare**.
-- Direzione artistica: **non avviata**.
+- Mappatura narrativa: **approvata dall'utente il 1 gennaio 2027**.
+- Valutazione preliminare del potenziale illustrativo: **approvata come valutazione orientativa; non equivale a pianificazione editoriale definitiva**.
+- Stima delle tavole: **indicativa, da verificare in fase di pianificazione editoriale**.
+- Direzione artistica: **approvata; documentata in `ART_DIRECTION.md`**.
 - Analisi testuale dettagliata: **non avviata**.
 - Pianificazione editoriale definitiva: **non avviata**.
+
+## Approvazione e revisioni
+
+| Versione | Data | Stato | Nota |
+|---|---|---|---|
+| 1–2 | — | Proposte | Mappatura iniziale e revisione. |
+| 3 | 1 gennaio 2027 | Approvata | Approvazione esplicita dell'utente della mappatura narrativa e della sua struttura in 11 nuclei. Le stime delle tavole restano orientative. |
