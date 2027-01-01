@@ -1,6 +1,6 @@
 # I06 — Il pendolo e i ratti
 
-- **Versione:** 1.6
+- **Versione:** 1.7
 - **Stato:** prompt revisionato; nuova immagine generata, in attesa di revisione editoriale
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P018–P021
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
@@ -21,7 +21,7 @@ The cell must read unmistakably as square. Its walls are formed by large metal p
 
 The ceiling is very high, approximately thirty to forty feet above the floor. It is constructed in a manner similar to the metal-plated walls. Its height must be unmistakable: show a substantial vertical interval between the protagonist and the ceiling, with the upper enclosure occupying a large, readable part of the composition. Use strong architectural perspective and visible ceiling depth to communicate a lofty chamber, not a low room with a ceiling immediately above the subject.
 
-One ceiling panel bears a large, faded painted allegorical figure of Father Time, closely following the user's supplied visual reference: an elderly, gaunt, long-bearded man with a severe hollow-eyed face, wearing a voluminous heavy hooded mantle with deep, weighty folds. He is shown frontally in a monumental seated or crouched pose, arms extended to either side. One hand holds the traditional scythe; the other holds a small balance-like pendulum weight suspended from a slender cord, following the reference image. The real pendulum mechanism hangs down from the ceiling in front of this painted panel, aligned with the figure and the protagonist below. The fresco must read immediately as the traditional allegory of Time, not as a generic muscular man or a demon. Preserve the aged mural's muted, damp-worn surface and painterly character.
+One ceiling panel bears a large, faded painted allegorical figure of Father Time, closely following the user's supplied visual reference: an elderly, gaunt, long-bearded man with a severe hollow-eyed face, wearing a voluminous heavy hooded mantle with deep, weighty folds. He is shown frontally in a monumental seated or crouched pose, arms extended to either side. One hand holds the traditional scythe. The other hand is raised and visibly grips or supports the upper suspension rod of the real pendulum as though the painted figure were holding the mechanism down from the ceiling. The rod emerges from the painted hand and descends into the real space, terminating in the large crescent blade. The painted hand, rod and blade must form one visually continuous vertical construction: the figure appears to support the blade from the ceiling. Do not depict a separate small balance or a second miniature pendulum in the other hand. The fresco must read immediately as the traditional allegory of Time, not as a generic muscular man or a demon. Preserve the aged mural's muted, damp-worn surface and painterly character.
 
 A real pendulum hangs directly above the centre of the protagonist's body, in exact vertical alignment with the central wooden framework. The painted figure of Time is on the ceiling panel immediately behind and above the pendulum, visually aligned with it. The blade, its suspension rod and the protagonist form one clear vertical axis. The pendulum must not appear displaced toward a wall or unrelated to the captive's position. It is unmistakably a real suspended object, not merely part of the painting.
 
@@ -33,7 +33,7 @@ The blade is still high above the protagonist. Do not show it close to his body,
 
 Only a small portion of the circular well should be glimpsed at the extreme lower edge or a side edge of the composition. The earthen dish of food is also only partly visible near the lower edge. These floor details are peripheral clues, not competing subjects.
 
-A few rats may be glimpsed at the lower edge, emerging from the partly visible well or near the food dish. Keep them small, peripheral and subordinate to the ceiling and pendulum. Do not place a rat prominently on the visible body in this composition.
+Several clearly recognisable, naturalistic rats must be visible again in the lower part of the composition. Show them emerging from the partly visible circular well and moving across the floor toward the earthen dish of meat. At least one rat is feeding at or immediately beside the dish; others are visible between the well and the food. They should be distinct animals with credible anatomy and fur, not vague shadows or indistinct shapes. Keep them secondary to the ceiling and pendulum, but large and legible enough to read immediately as rats.
 
 The dish is near the wooden framework, consistent with the previous scene. Do not make the rats a monstrous swarm or give them exaggerated proportions. They are large, numerous and ravenous, but remain realistic animals.
 
