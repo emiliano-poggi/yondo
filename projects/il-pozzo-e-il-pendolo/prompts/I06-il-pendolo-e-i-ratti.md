@@ -1,6 +1,6 @@
 # I06 — Il pendolo e i ratti
 
-- **Versione:** 1.3
+- **Versione:** 1.4
 - **Stato:** prompt revisionato; nuova immagine generata, in attesa di revisione editoriale
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P018–P021
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
@@ -25,7 +25,7 @@ One ceiling panel bears a large painted allegorical figure of Time, represented 
 
 A real pendulum hangs directly above the centre of the protagonist's body, in exact vertical alignment with the central wooden framework. The painted figure of Time is on the ceiling panel immediately behind and above the pendulum, visually aligned with it. The blade, its suspension rod and the protagonist form one clear vertical axis. The pendulum must not appear displaced toward a wall or unrelated to the captive's position. It is unmistakably a real suspended object, not merely part of the painting.
 
-Its heavy brass rod supports a substantial crescent-shaped steel blade. The crescent is about one foot from horn to horn, with both horns pointing upward and a sharp lower edge. Its form should be clearly recognisable, with convincing weight and metallic substance. The blade is suspended high above the protagonist, with a large visible vertical distance between blade and body. It must not be lowered toward him. Give the blade enough visual scale and definition to read as a heavy cutting instrument, but preserve the true spatial distance established by the very high ceiling.
+Its heavy brass rod supports a very large, substantial crescent-shaped steel blade. The crescent is about one foot from horn to horn, with both horns pointing upward and a sharp lower edge. Despite remaining high above the protagonist, the blade must be visually prominent and considerably larger in the frame than in previous versions: broad, heavy, thick and unmistakably capable of cutting. It should occupy a strong portion of the upper composition, with its curved silhouette and sharpened lower edge clearly readable. Do not reduce it to a small pendant or delicate ornament. Preserve the large vertical distance between blade and body; its apparent scale comes from its actual stated dimensions and visual prominence, not from lowering it toward the prisoner.
 
 The blade is still high above the protagonist. Do not show it close to his body, descending toward him or already occupying a later stage of the torture. Its movement is slow and limited, suggested by a slight inclination or position in the swing, without artificial motion trails.
 
@@ -57,12 +57,12 @@ Use selective, dramatic lighting to reveal the protagonist, the pendulum blade, 
 
 Use a restrained palette of mineral greys, graphite, cold browns, muted ochres, dirty ivory and blue-grey or green-grey shadows. The metal plates should appear aged and slightly oxidised; the brass rod should have a subdued metallic warmth; the crescent blade should catch a limited, cold reflection. The wall and ceiling paintings must look faded and affected by dampness.
 
-Render the wooden framework as plain, low and rough, the strap as a single thick flexible band, the floor as worn stone, the dish as simple earthenware, and the rats with naturalistic anatomy and fur.
+Render the wooden framework as plain, low and rough. Render the restraint as a heavy, broad leather surcingle or belt-like strap: multiple tight overlapping turns with clear leather grain, worn edges and convincing tension. It must look like robust leather bindings, not soft textile bandages. The floor is worn stone, the dish simple earthenware, and the rats have naturalistic anatomy and fur.
 
 ### Narrative and continuity constraints
 
 - Preserve the square cell.
-- Preserve the low wooden framework and the single continuous surcingle-like strap established in I05.
+- Preserve the low wooden framework and the single continuous leather surcingle-like strap established in I05; its many close turns should visually resemble tightly wrapped broad leather belts.
 - The protagonist remains in exactly the same longitudinal position and orientation as in I05, viewed from the same first-person supine camera logic; do not show his face.
 - The free left arm remains on the viewer's left, the well on the viewer's right, and the food dish beside the framework on the left.
 - The protagonist is looking toward the ceiling.
@@ -87,7 +87,8 @@ Landscape 16:9 composition, intended master resolution 3840 × 2160 px, minimum 
 - [ ] The cell reads clearly as square.
 - [ ] The protagonist retains the same first-person supine orientation and spatial placement as I05; his face is not visible.
 - [ ] The free left arm remains to the viewer's left, the well to the right, and the dish beside the framework on the left.
-- [ ] The low wooden framework and continuous surcingle-like strap remain consistent with I05.
+- [ ] The low wooden framework remains consistent with I05.
+- [ ] The bindings read as thick, tight, overlapping leather belt-like bands, while remaining one continuous strap.
 - [ ] The painted figure of Time and the real pendulum are visually associated.
 - [ ] The ceiling's great height is unmistakable.
 - [ ] The crescent-shaped steel blade is clearly recognisable, substantial in scale and still high.
