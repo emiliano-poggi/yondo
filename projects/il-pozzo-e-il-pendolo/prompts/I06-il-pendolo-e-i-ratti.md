@@ -1,6 +1,6 @@
 # I06 — Il pendolo e i ratti
 
-- **Versione:** 1.4
+- **Versione:** 1.5
 - **Stato:** prompt revisionato; nuova immagine generata, in attesa di revisione editoriale
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P018–P021
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
@@ -21,7 +21,7 @@ The cell must read unmistakably as square. Its walls are formed by large metal p
 
 The ceiling is very high, approximately thirty to forty feet above the floor. It is constructed in a manner similar to the metal-plated walls. Its height must be unmistakable: show a substantial vertical interval between the protagonist and the ceiling, with the upper enclosure occupying a large, readable part of the composition. Use strong architectural perspective and visible ceiling depth to communicate a lofty chamber, not a low room with a ceiling immediately above the subject.
 
-One ceiling panel bears a large painted allegorical figure of Time, represented in the traditional manner, except that it holds a pendulum instead of a scythe.
+One ceiling panel bears a large, faded painted allegorical figure of Father Time, following the traditional iconography: an aged, bearded winged personification of Time, with the familiar attributes and solemn pose of the old allegory. The sole deliberate substitution is that the object in his hand is a pendulum instead of a scythe. The fresco must read immediately as a painted allegory of Time, not as a generic muscular man or a demon. The pendulum in the fresco is an attribute held by the figure; the real suspended pendulum hangs below the panel in the same visual alignment.
 
 A real pendulum hangs directly above the centre of the protagonist's body, in exact vertical alignment with the central wooden framework. The painted figure of Time is on the ceiling panel immediately behind and above the pendulum, visually aligned with it. The blade, its suspension rod and the protagonist form one clear vertical axis. The pendulum must not appear displaced toward a wall or unrelated to the captive's position. It is unmistakably a real suspended object, not merely part of the painting.
 
@@ -57,7 +57,7 @@ Use selective, dramatic lighting to reveal the protagonist, the pendulum blade, 
 
 Use a restrained palette of mineral greys, graphite, cold browns, muted ochres, dirty ivory and blue-grey or green-grey shadows. The metal plates should appear aged and slightly oxidised; the brass rod should have a subdued metallic warmth; the crescent blade should catch a limited, cold reflection. The wall and ceiling paintings must look faded and affected by dampness.
 
-Render the wooden framework as plain, low and rough. Render the restraint as a heavy, broad leather surcingle or belt-like strap: multiple tight overlapping turns with clear leather grain, worn edges and convincing tension. It must look like robust leather bindings, not soft textile bandages. The floor is worn stone, the dish simple earthenware, and the rats have naturalistic anatomy and fur.
+Render the wooden framework as plain, low and rough. Render the restraint as one continuous heavy leather surcingle passed in many tight convolutions. Each turn visibly wraps around the body and limbs and secures them against the wooden frame; the leather bands compress the clothing and body and show clear tension, pressure and overlap. They must read as bindings, not as a cover or blanket. No soft textile bandages, no loose strips. The floor is worn stone, the dish simple earthenware, and the rats have naturalistic anatomy and fur.
 
 ### Narrative and continuity constraints
 
