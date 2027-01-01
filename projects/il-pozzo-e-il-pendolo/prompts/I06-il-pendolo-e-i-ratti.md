@@ -1,7 +1,7 @@
 # I06 — Il pendolo e i ratti
 
-- **Versione:** 1.0
-- **Stato:** prompt approvato; immagine generata, in attesa di revisione editoriale
+- **Versione:** 1.1
+- **Stato:** prompt revisionato; nuova immagine generata, in attesa di revisione editoriale
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P018–P021
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
 
@@ -13,19 +13,19 @@ Create a realistic, painterly digital illustration for an illustrated edition of
 
 Depict the protagonist lying supine on a low, plain wooden framework in the centre of a square prison cell. He remains bound by a single long, broad, continuous strap resembling a surcingle, passing in multiple convolutions around his body and limbs. Only his head and left arm are free.
 
-The protagonist has turned his head and is looking upward toward the ceiling. His face is visible only insofar as the chosen perspective naturally allows, with an expression of uneasy wonder and dawning apprehension. His attention is directed toward the pendulum overhead.
+Maintain the exact spatial orientation and camera logic established in the approved I05 image. The protagonist remains supine on the same low wooden framework, aligned lengthwise from the near foreground toward the far wall; his bound torso and legs occupy the central foreground, while his free left arm rests on the floor to the viewer's left. The circular well remains to the viewer's right, and the food dish stays beside the framework on the left. Do not rotate the body, move the framework to another part of the room, or change the established left-right relationships. Preserve the first-person, supine viewpoint of I05: do not switch to an external side view and do not show the protagonist's face. The upward direction of his attention is conveyed by the camera's elevated sightline toward the ceiling and pendulum, not by turning the scene into a view of a different body position.
 
 The cell must read unmistakably as square. Its walls are formed by large metal plates, with visible seams, slight depressions and faded, damp-blurred paintings of macabre figures. The floor is worn stone. Preserve the material and architectural continuity of the previously established cell.
 
 ### The pendulum and the painted figure of Time
 
-The ceiling is very high, approximately thirty to forty feet above the floor. It is constructed in a manner similar to the metal-plated walls.
+The ceiling is very high, approximately thirty to forty feet above the floor. It is constructed in a manner similar to the metal-plated walls. Its height must be unmistakable: show a substantial vertical interval between the protagonist and the ceiling, with the upper enclosure occupying a large, readable part of the composition. Use strong architectural perspective and visible ceiling depth to communicate a lofty chamber, not a low room with a ceiling immediately above the subject.
 
 One ceiling panel bears a large painted allegorical figure of Time, represented in the traditional manner, except that it holds a pendulum instead of a scythe.
 
 A real pendulum hangs in direct correspondence with this painted figure, so that the painted image and the physical mechanism appear iconographically connected. The pendulum must be unmistakably a real suspended object, not merely part of the painting.
 
-Its heavy brass rod supports a substantial crescent-shaped steel blade. The crescent is about one foot from horn to horn, with both horns pointing upward and a sharp lower edge. Its form should be clearly recognisable, with convincing weight and metallic substance.
+Its heavy brass rod supports a substantial crescent-shaped steel blade. The crescent is about one foot from horn to horn, with both horns pointing upward and a sharp lower edge. Its form should be clearly recognisable, with convincing weight and metallic substance. Do not render it as a small pendant or miniature ornament: the blade must have a visually substantial width and thickness, proportionate to the stated one-foot span, and occupy enough of the upper composition to read immediately as a heavy cutting instrument. Keep its actual distance from the protagonist consistent with the very high ceiling.
 
 The blade is still high above the protagonist. Do not show it close to his body, descending toward him or already occupying a later stage of the torture. Its movement is slow and limited, suggested by a slight inclination or position in the swing, without artificial motion trails.
 
@@ -39,7 +39,7 @@ The dish is near the wooden framework, consistent with the previous scene. Do no
 
 ### Composition and visual hierarchy
 
-Use a broad oblique interior view that can include the protagonist, the ceiling panel and pendulum, the well and the rats within one coherent spatial composition.
+Use the same longitudinal orientation and left-right layout as the approved I05 image, while opening the view upward to include the high ceiling. The protagonist's bound body extends from the lower foreground toward the far wall; the free left arm remains on the viewer's left; the well remains on the viewer's right. Avoid an external three-quarter view that changes the protagonist's position or makes him appear turned sideways. The ceiling panel and pendulum must be included above, with enough vertical architecture visible to communicate the great height of the chamber.
 
 The image should establish two simultaneous directions of attention:
 
@@ -62,7 +62,8 @@ Render the wooden framework as plain, low and rough, the strap as a single thick
 
 - Preserve the square cell.
 - Preserve the low wooden framework and the single continuous surcingle-like strap established in I05.
-- The protagonist is supine, with only head and left arm free.
+- The protagonist remains in exactly the same longitudinal position and orientation as in I05, viewed from the same first-person supine camera logic; do not show his face.
+- The free left arm remains on the viewer's left, the well on the viewer's right, and the food dish beside the framework on the left.
 - The protagonist is looking toward the ceiling.
 - The pendulum corresponds directly to the painted figure of Time.
 - The crescent blade is already recognisable but remains high above the protagonist.
@@ -83,10 +84,12 @@ Landscape 16:9 composition, intended master resolution 3840 × 2160 px, minimum 
 ### Validation checklist
 
 - [ ] The cell reads clearly as square.
-- [ ] The protagonist is supine and looking toward the ceiling.
+- [ ] The protagonist retains the same first-person supine orientation and spatial placement as I05; his face is not visible.
+- [ ] The free left arm remains to the viewer's left, the well to the right, and the dish beside the framework on the left.
 - [ ] The low wooden framework and continuous surcingle-like strap remain consistent with I05.
 - [ ] The painted figure of Time and the real pendulum are visually associated.
-- [ ] The crescent-shaped steel blade is clearly recognisable and still high.
+- [ ] The ceiling's great height is unmistakable.
+- [ ] The crescent-shaped steel blade is clearly recognisable, substantial in scale and still high.
 - [ ] The circular well is visible to the protagonist's right.
 - [ ] Several rats emerge from the well.
 - [ ] One rat is already near the food dish.
