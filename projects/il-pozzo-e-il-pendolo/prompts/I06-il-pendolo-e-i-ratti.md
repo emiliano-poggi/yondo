@@ -1,7 +1,7 @@
 # I06 — Il pendolo e i ratti
 
 - **Versione:** 1.9
-- **Stato:** prompt revisionato; nuova immagine generata, in attesa di revisione editoriale
+- **Stato:** prompt e immagine approvati dall'utente
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P018–P021
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
 
