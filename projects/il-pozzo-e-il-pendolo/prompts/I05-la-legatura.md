@@ -1,6 +1,6 @@
 # I05 — La legatura
 
-- **Versione:** 1.1
+- **Versione:** 1.2
 - **Stato:** prompt approvato; revisione richiesta dopo la prima generazione
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P016–P017; controllo retrospettivo della struttura in P032 e della posizione del pozzo in P037
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
@@ -15,7 +15,7 @@ Depict the protagonist's first-person view immediately after waking in the priso
 
 Do not show the protagonist from outside or show his face. His own body is visible from his supine viewpoint: torso and legs in the foreground. A single long, continuous, broad strap resembling a surcingle passes in many convolutions around his limbs and body. It is one continuous band, not separate straps. It is plain, worn and flexible, with no buckles, metal fittings, holes, adjustment tongues, belt ends, clasps or other belt-like hardware. Do not depict a rope, cord, chain or a collection of narrow belts. The strap should lie close around the body and limbs, visibly securing him to the low wooden framework.
 
-Only the head and the left arm are free. The left arm is extended outward and downward from the body, but the earthen dish is on the stone floor beside the framework and beyond an easy, comfortable reach. The hand strains toward it; the distance and awkward angle make clear that he can obtain food only with considerable effort. Do not place the dish directly under the hand or within effortless reach. The right arm remains restrained.
+Only the head and the left arm are free. Only the left arm is free. Show it resting naturally and visibly unbound alongside the body, with a relaxed hand; it is not reaching, stretching, gesturing or attempting to grasp anything. The right arm remains restrained. The earthen dish is on the stone floor beside the wooden framework, nearer to the body than in the previous version, but it should not be positioned directly under the hand or appear immediately accessible. The image should show the arm as free without illustrating an action of trying to reach the food.
 
 ### Composition and viewpoint
 
@@ -23,12 +23,12 @@ Use an unmistakable first-person perspective from a person lying supine on the l
 
 Beyond and to either side of the body, the viewer sees the cell walls rising around the frame. Include enough of the enclosure to make the walls a significant secondary subject: large metal plates with visible seams or joints, slight shallow depressions at irregular intervals, and rough faded paintings of threatening fiends, skeleton-like forms and other macabre figures. These must read clearly as old painted images on metal, not as living creatures, apparitions or sculptural ornament. Their outlines remain discernible, while their colours are faded and blurred by dampness.
 
-The stone floor is visible around the low framework. The circular pit is in the centre of the cell; from this first-person angle it may be visible in the middle or far distance, slightly to the viewer's right, consistent with the later passage in which the narrator sees it just within view to his right. It must remain spatially credible and secondary to the binding. Place the earthen dish containing strongly seasoned meat on the stone floor beside the wooden framework, visibly separated from the free left hand by a difficult stretch. Do not include the pitcher: it has been removed.
+The stone floor is visible around the low framework. The circular pit is in the centre of the cell; from this first-person angle it may be visible in the middle or far distance, slightly to the viewer's right, consistent with the later passage in which the narrator sees it just within view to his right. It must remain spatially credible and secondary to the binding. Place the earthen dish containing strongly seasoned meat on the stone floor beside the wooden framework, somewhat closer to the protagonist than before. Keep a modest but clear gap between the dish and the relaxed free left hand. Do not use the arm's pose to demonstrate the distance or the effort required. Do not include the pitcher: it has been removed.
 
 ### Visual hierarchy
 
 1. The protagonist's own body and the one continuous surcingle-like strap.
-2. The free left arm reaching with difficulty toward the dish on the floor.
+2. The free left arm, shown simply as unbound and resting naturally; the dish remains a secondary nearby object.
 3. The metal-plated walls and their faded, repulsive painted figures.
 4. The stone floor and the circular pit, visible only as the perspective naturally permits.
 
@@ -36,7 +36,7 @@ The walls must be clearly perceived, but they must not displace the binding as t
 
 ### Light, palette and materials
 
-Use selective, motivated low light to reveal the strap, the body, the plain wooden framework, the dish, and portions of the walls while allowing other areas to recede into deep, dimensional shadow. Avoid uniform illumination. The source of light should remain uncertain and should not become a conspicuous invented object or supernatural glow. Ensure that the strap's continuous path and the difficult reach toward the dish remain legible.
+Use selective, motivated low light to reveal the strap, the body, the plain wooden framework, the dish, and portions of the walls while allowing other areas to recede into deep, dimensional shadow. Avoid uniform illumination. The source of light should remain uncertain and should not become a conspicuous invented object or supernatural glow. Ensure that the strap's continuous path remains legible, and that the free left arm is clearly distinguishable without a reaching gesture.
 
 Use a restrained palette of mineral greys, graphite, deep browns, muted ochres, dirty ivory, and cold blue-grey or green-grey shadows. Keep the wall paintings faded and damp-blurred, with subdued colours rather than vivid horror accents. Render the metal plates as aged, dark, slightly oxidised metal; the floor as worn stone; the framework as plain rough wood; the strap as a single thick, worn and flexible band; and the dish as simple earthenware. Anatomy and fabric must remain naturalistic.
 
@@ -72,7 +72,8 @@ Landscape 16:9 composition, intended master resolution 3840 × 2160 px, minimum 
 - [ ] Exactly one continuous broad surcingle-like strap passes in many convolutions around the body and limbs.
 - [ ] The strap has no buckle, clasp, fitting or belt-like hardware and is not a rope.
 - [ ] Only the head and left arm are free.
-- [ ] The left hand strains toward a dish on the floor that is difficult to reach.
+- [ ] The left arm is visibly free but relaxed, with no reaching gesture.
+- [ ] The dish is somewhat closer than before, remains on the floor and is not touching the hand.
 - [ ] The dish contains strongly seasoned meat; the pitcher is absent.
 - [ ] Metal-plated walls and faded painted figures are visible and materially credible.
 - [ ] The circular pit is positioned consistently with the room's centre and may appear to the viewer's right.
