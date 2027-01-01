@@ -1,7 +1,7 @@
 # I01 — Le sette candele
 
 **Versione del prompt:** 1.1  
-**Stato:** prompt validato con generazione di prova  
+**Stato:** prompt validato; immagine I01 approvata dall'utente il 1 gennaio 2027  
 **Opera:** Edgar Allan Poe, *The Pit and the Pendulum* (*Il pozzo e il pendolo*)  
 **Nucleo:** N01 — Condanna e perdita della coscienza  
 **Paragrafo illustrato:** P001  
@@ -94,4 +94,4 @@ Master target: 3840 × 2160 pixels, sRGB. Keep principal elements within a 5% sa
 
 ## Nota sullo stato
 
-Il prompt è stato validato attraverso una generazione di prova e le successive revisioni compositive. La validazione del prompt non equivale all'approvazione definitiva di un'immagine master: l'asset generato resta soggetto a revisione separata.
+Il prompt è stato validato attraverso le generazioni di prova e le successive revisioni compositive. L'ultima generazione è stata approvata esplicitamente dall'utente il 1 gennaio 2027. Il verbale della revisione è registrato in `projects/il-pozzo-e-il-pendolo/reviews/I01-revisione-immagine.md`.
