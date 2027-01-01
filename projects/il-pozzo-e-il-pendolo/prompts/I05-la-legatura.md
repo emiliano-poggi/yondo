@@ -1,7 +1,7 @@
 # I05 — La legatura
 
 - **Versione:** 1.2
-- **Stato:** prompt approvato; revisione richiesta dopo la prima generazione
+- **Stato:** prompt e immagine approvati dall'utente
 - **Fonte:** Edgar Allan Poe, *The Pit and the Pendulum*, P016–P017; controllo retrospettivo della struttura in P032 e della posizione del pozzo in P037
 - **Direzione artistica:** `ART_DIRECTION.md`, versione 1.0 approvata
 
